@@ -1,0 +1,18 @@
+SITE JÉSSICA LIMA — PUBLICAÇÃO NA VERCEL
+
+Arquivos do site:
+- index.html (página principal)
+- jessica-lima-hero.webp (foto da primeira seção)
+- vercel.json (configuração para site estático)
+
+Como publicar:
+1. Entre em https://github.com e crie uma conta ou faça login.
+2. Crie um repositório novo chamado jessicalima-site.
+3. Envie os arquivos desta pasta para a raiz do repositório (index.html, jessica-lima-hero.webp e vercel.json).
+4. Entre em https://vercel.com e faça login com GitHub.
+5. Clique em Add New > Project e importe o repositório jessicalima-site.
+6. Em Project Name, tente usar jessicalima. O endereço jessicalima.vercel.app depende de o nome estar disponível.
+7. Framework Preset: Other. Não precisa preencher Build Command nem Output Directory (o vercel.json já configura o site estático).
+8. Clique em Deploy.
+
+Após a publicação, a Vercel mostrará o endereço público do site.
